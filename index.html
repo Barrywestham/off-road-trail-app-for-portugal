@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Terra Batida</title>
+<meta name="claude:search" content="Off-road route app for 4x4s and quads in Portugal. Follow a ten-day north to south trip from Rio Caldo to Lagos with fuel stops, or browse dirt-track loops in 15 hill areas on a shaded relief map, plan your own by tapping tracks, follow a rally-style roadbook with tulip diagrams, check climb, time and fuel, and save or export GPX. Green and vermilion map app, similar to Wikiloc or a trail navigator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+</head><body>
+<claude-header><header><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 26 12 9l5 8 4-5 8 14z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M15 26c0-4 5-4 3-8" fill="none" stroke="#ff5a36" stroke-width="2.6" stroke-linecap="round"/></svg><b>Terra Batida</b></header></claude-header>
+<main id="app">
+ <section id="map" aria-label="Map">
+  <canvas id="cv" tabindex="0" aria-label="Map. Drag to move, scroll or pinch to zoom."></canvas>
+  <button id="back" class="pill" hidden>All Portugal</button>
+  <div class="ctl"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit" aria-label="Fit to view"><svg viewBox="0 0 20 20"><path d="M2 7V2h5M13 2h5v5M18 13v5h-5M7 18H2v-5"/></svg></button><button id="gps" aria-label="Show my position" hidden><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="5"/><path d="M10 1v4M10 15v4M1 10h4M15 10h4"/></svg></button><button id="big" aria-label="Expand map"><svg viewBox="0 0 20 20"><path d="M3 12l7-7 7 7"/></svg></button></div>
+  <div id="note" role="status" hidden></div>
+  <div id="scale"><i></i><span></span></div>
+  <div id="credit">© OpenStreetMap contributors, Overture Maps</div>
+ </section>
+ <section id="panel"></section>
+ <nav id="nav"></nav>
+</main>
+<script src="app.js"></script>
+</body></html>
